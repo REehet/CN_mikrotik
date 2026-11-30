@@ -1312,6 +1312,7 @@
 :do { add dst-address=103.141.10.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=103.142.82.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=103.142.96.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
+:do { add dst-address=103.142.102.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=103.142.234.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=103.143.16.0/22 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=103.143.228.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
@@ -3319,6 +3320,7 @@
 :do { add dst-address=198.208.67.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=198.208.112.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=199.19.20.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
+:do { add dst-address=199.19.22.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=199.182.239.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=199.190.46.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=199.244.144.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
