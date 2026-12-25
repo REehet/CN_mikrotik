@@ -277,6 +277,7 @@
 :do { add dst-address=43.109.224.0/22 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=43.109.228.0/23 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=43.109.232.0/21 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
+:do { add dst-address=43.109.240.0/24 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=43.109.244.0/22 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=43.116.128.0/20 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
 :do { add dst-address=43.136.0.0/13 gateway=pppoe-CMCC distance=10 comment="CN" } on-error={}
